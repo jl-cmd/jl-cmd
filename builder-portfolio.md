@@ -169,21 +169,24 @@ Actively maintained projects with inspectable source code.
 
 ## What I would build with Grok
 
+**My goal is to reach a broader customer base by building a standalone mobile personalization app, using Grok as a core development and integration tool.**
+
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "15px"}, "flowchart": {"nodeSpacing": 8, "rankSpacing": 22, "padding": 8, "diagramPadding": 6}}}%%
 flowchart TD
-  S1("📋 <b>1</b> Define a representative task") --> H("⭐ <b>PROPOSED WORK</b><br/>Integrate Grok into<br/>reusable agent workflows")
-  H --> S2("⚙️ <b>2</b> Compare model outputs and tool use")
-  S2 --> S3("🚦 <b>3</b> Verify outcomes and share feedback")
-  S1 -. "🚩 challenge" .-> F("Model capabilities need evaluation<br/>on realistic tasks")
-  H -. "✅ goal" .-> G("Reusable integrations<br/>and actionable developer feedback")
-  R("👤 <b>Started by</b><br/>Developer") -.-> H
+  S1("🎨 <b>1</b> Existing digital design catalog") --> H("⭐ <b>BUILD WITH GROK</b><br/>Independent mobile<br/>personalization app")
+  H --> S2("📱 <b>2</b> Launch an iPhone app")
+  S2 --> S3("📊 <b>3</b> Learn from customer adoption")
+  S1 -. "🚩 opportunity" .-> F("Reach beyond the existing<br/>distribution platform")
+  H -. "✅ goal" .-> G("Open a new customer channel<br/>and grow the business")
+  R("🤖 <b>Grok tooling</b><br/>Coding, integrations,<br/>testing and verification") -.-> H
+  S3 --> S4("🌐 <b>4</b> Expand the catalog and evaluate Android")
   classDef stage fill:#1e293b,stroke:#64748b,color:#e2e8f0
   classDef here fill:#b45309,stroke:#fbbf24,stroke-width:3px,color:#ffffff
   classDef start fill:#1e3a8a,stroke:#93c5fd,color:#ffffff
   classDef fail fill:#7f1d1d,stroke:#f87171,color:#ffffff
   classDef good fill:#14532d,stroke:#4ade80,color:#ffffff
-  class S1,S2,S3 stage
+  class S1,S2,S3,S4 stage
   class H here
   class R start
   class F fail
@@ -194,11 +197,13 @@ flowchart TD
 
 <table width="100%">
 <tbody>
-<tr><td width="260">⚙️ <b>Integrate</b></td><td width="740">Grok-compatible agent workflows and automated quality checks.</td></tr>
-<tr><td width="260">🔎 <b>Evaluate</b></td><td width="740">Cross-model comparisons of coding, research, tool use and verification.</td></tr>
-<tr><td width="260">✅ <b>Deliver</b></td><td width="740">Reusable integrations, practical test cases and actionable feedback for developers.</td></tr>
+<tr><td width="260">📱 <b>Build a consumer app</b></td><td width="740">Bring original digital designs to a wider audience through a standalone iPhone app offering coordinated wallpapers, widgets, icons and other supported personalization features.</td></tr>
+<tr><td width="260">⚙️ <b>Build with Grok</b></td><td width="740">Use Grok for software architecture, implementation, API integrations, automated testing and development tooling. Integrate it into my existing agent and production workflows.</td></tr>
+<tr><td width="260">📈 <b>Grow and validate</b></td><td width="740">Launch an initial product, measure customer adoption, and use the results to guide catalog expansion and potential Android support.</td></tr>
 </tbody>
 </table>
+
+I have already completed an initial research and planning phase for this expansion. The next step is to turn that plan into a real product while developing reusable Grok integrations that support ongoing engineering and production work.
 
 ---
 
