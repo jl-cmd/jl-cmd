@@ -1,50 +1,46 @@
 # AI Builder Portfolio
 
-**AI agent infrastructure · Developer tools · Production automation**
+**AI agent infrastructure · Developer tooling · Production automation**
 
-I build tools that help AI coding agents complete complex engineering work reliably. My focus is on repeatable engineering workflows, automated quality checks, verified outcomes, and practical integration of multiple AI platforms into real software development.
+I build practical AI development tools and automation systems for real engineering and production workflows. My work focuses on repeatable execution, automated quality checks, human review, and evidence that work is complete.
 
-## Actively maintained projects
+**[Download the interactive WebGL portfolio](https://github.com/jl-cmd/jl-cmd/raw/refs/heads/main/ai-builder-portfolio.html)** — six chapters with diagrams, case studies, and links to active public projects. Save the HTML file and open it in a browser.
+
+## Production engineering case studies
+
+The following are anonymized summaries of implemented business systems. The illustrations use conceptual examples; proprietary code, product assets, infrastructure details, and customer information remain private.
+
+| Work | System built | What it enables |
+| :--- | :--- | :--- |
+| Creative production automation | Python-driven asset conversion, batch processing, packaging, validation, and staged publishing for mobile personalization products. | A repeatable path from designer artwork to release-ready packages. |
+| Automated asset quality checks | Programmatic visual and structural checks, package validation, preview evidence, and actionable warning records. | Reviewers can identify defects during preparation and act on specific evidence. |
+| AI-assisted software delivery | Path-aware checks, automated code and security review, tracked findings, and merge-queue validation. | A controlled workflow linking software changes to their verification. |
+
+## Actively maintained public projects
 
 | Project | What it delivers | Latest update (as of Dec 4, 2026) |
 | :--- | :--- | :--- |
-| [claude-dev-env](https://github.com/jl-cmd-projects/claude-dev-env) | A reusable AI development environment that installs coding standards, testing and quality hooks, specialized agents, skills, and execution policies. | [Dec 4, 2026](https://github.com/jl-cmd-projects/claude-dev-env/commit/5e024e1c2cdec6f37673cf34d23a7bedc32f2dd1) |
-| [DeepStack](https://github.com/jl-cmd-projects/DeepStack) | A cross-platform agent plugin that expands the depth and scope of engineering tasks and requires evidence before declaring work complete. Supports Claude Code, Codex, Copilot, and Cursor. | [Dec 2, 2026](https://github.com/jl-cmd-projects/DeepStack/commit/5d97fe49396a1fa8459e48ec0f74963d912d9cb2) |
-| [pstack fork](https://github.com/jl-cmd/pstack-claude) | An upstream-derived engineering skills toolkit with custom workflow and verification improvements. Original authorship is credited in the repository. | [Oct 30, 2026](https://github.com/jl-cmd/pstack-claude/commit/1fe5daa15188270b9a69e0cb4f933ed2b8178b51) |
+| [claude-dev-env](https://github.com/jl-cmd-projects/claude-dev-env) | Reusable development standards, automated testing and quality hooks, agents, skills, and execution policies. | [Dec 4, 2026](https://github.com/jl-cmd-projects/claude-dev-env/commit/5e024e1c2cdec6f37673cf34d23a7bedc32f2dd1) |
+| [DeepStack](https://github.com/jl-cmd-projects/DeepStack) | Cross-platform agent workflows that expand task depth and require evidence before declaring work complete. | [Dec 2, 2026](https://github.com/jl-cmd-projects/DeepStack/commit/5d97fe49396a1fa8459e48ec0f74963d912d9cb2) |
+| [pstack fork](https://github.com/jl-cmd-projects/pstack-claude) | Maintained upstream-derived engineering skills, with custom workflow, verification, and integration patches. Original authorship is credited in the repository. | [Nov 25, 2026](https://github.com/jl-cmd-projects/pstack-claude/commit/cd5d14e6fd7c4df89479fbd1eb3b314b1492cd5c) |
 
-## How the tools fit together
+## How the work fits together
 
 ```mermaid
-flowchart TD
-    A[Engineering goal] --> B[Define a clear task]
-    B --> C[Research and plan]
-    C --> D[Agent implementation]
-    D --> E[Automated checks]
-    E --> F[Verify completion]
-    F --> G[Record outcomes]
-    G --> H[Reusable knowledge]
-    H --> B
+flowchart LR
+    A[Define a goal] --> B[Plan and build]
+    B --> C[Run checks]
+    C --> D[Verify results]
+    D --> E[Release]
+    D --> F[Record evidence]
+    F --> A
 ```
-
-These projects address different parts of the same challenge: making AI-assisted engineering repeatable, auditable, and useful across sessions and codebases.
-
-## Real-world application
-
-My work also includes Python-based business automation, API integrations, and workflow orchestration. I use AI-assisted development as part of ongoing software engineering, including testing, review, and maintenance.
-
-The public projects above provide inspectable examples of the reusable engineering tools behind that work.
 
 ## What I would build with Grok
 
-- A Grok-compatible agent workflow and quality-checking layer.
-- Cross-model evaluations of coding, research, verification, and tool use on real engineering tasks.
-- Reliable agent orchestration with explicit completion criteria, persistent state, and reviewable evidence.
-- Reusable integrations that help developers adopt Grok within existing coding workflows.
+- Grok-compatible agent workflows and quality-checking integrations.
+- Cross-model evaluations for coding, research, tool use, and verification on representative engineering tasks.
+- Reusable agent orchestration with explicit completion criteria and reviewable evidence.
+- Practical integrations, test cases, and actionable feedback for developers.
 
-I would use the Builders program to explore Grok's coding and API capabilities, build practical integrations, and provide actionable feedback based on real development workflows.
-
----
-
-**Technical focus:** Python, TypeScript, Node.js, GitHub, automated testing, API integrations, agent hooks, and multi-model workflows.
-
-All linked projects are public. This portfolio describes project capabilities; it makes no claims about independently measured performance or usage.
+**Technical focus:** Python, TypeScript, Node.js, GitHub, automated testing, APIs, agent hooks, and multi-model workflows.
